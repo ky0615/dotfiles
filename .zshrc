@@ -27,7 +27,7 @@ plugins=(
   sudo
   terraform
   tig
-  yarn npm
+  npm
   zsh-interactive-cd
   # zsh-autosuggestions
   # zsh-syntax-highlighting
