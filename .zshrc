@@ -8,7 +8,7 @@ export LC_CTYPE=ja_JP.UTF-8
 export LC_TIME=ja_JP.UTF-8
 export LC_NAME=ja_JP.UTF-8
 export LESSCHARSET=utf-8
-export GPG_TTY=$(tty)
+export GPG_TTY=$TTY
 
 # zsh config
 ZSH=$HOME/dotfiles/oh-my-zsh
@@ -34,7 +34,6 @@ plugins=(
 )
 
 source $ZSH/oh-my-zsh.sh
-source $HOME/.zshrc.custom
 
 # User configuration
 export PATH="/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/sbin:/bin:$HOME/bin:"$PATH
@@ -67,3 +66,6 @@ alias l='ls -lah'
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 
 source ~/.zshrc.env
+
+# マシン固有の設定（git 管理外）。後から上書きできるよう最後に読む
+[ -f ~/.zshrc.custom ] && source ~/.zshrc.custom
