@@ -47,3 +47,7 @@
 	gpgsign = true
 [gpg]
 	program = gpg
+[scalar]
+	repo = /Users/tarosa/workspace/sbc/sbc-ai
+[maintenance]
+	repo = /Users/tarosa/workspace/sbc/sbc-ai
